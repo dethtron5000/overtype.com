@@ -1,5 +1,6 @@
 import './Speaking.css';
 
+
 const groups = {};
 
 const list = [
@@ -27,8 +28,7 @@ const list = [
   },
   {
     d: 'October 2013',
-    title:
-			'Taming Galactus: How Marvel Uses Graph Theory and NoSQL to Understand its Fictional Universe',
+    title: 'Taming Galactus: How Marvel Uses Graph Theory and NoSQL to Understand its Fictional Universe',
     link: 'https://livestream.com/hugeinc/events/2474611',
     venue: 'Tech Talks at Huge',
     location: 'Brooklyn, New York',
