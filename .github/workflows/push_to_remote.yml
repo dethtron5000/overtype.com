@@ -4,6 +4,7 @@
 name: Push to Remote
 
 on:
+ workflow_dispatch: {}
  workflow_run:
     workflows: ["Test and Build Node.js"] 
     types:
